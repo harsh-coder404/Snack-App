@@ -135,7 +135,7 @@ Contributions are welcome! Please follow these steps:
 
 ## 📝 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is not to be used by other peoples as it is a personal project.
 
 ## 👨‍💻 Author
 
