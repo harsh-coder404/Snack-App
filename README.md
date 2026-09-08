@@ -149,4 +149,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-**Note**: This is a demo/learning project. Feel free to use it as a reference for your own projects!
+**Note**: This is a demo/learning project. 
